@@ -1,0 +1,19 @@
+{
+  "Group": "it.FuryTale",
+  "Name": "FuryCore",
+  "Main": "it.FuryCore.plugin.FuryCore",
+  "Version": "1.0.0",
+  "Description": "QoL & Utility for FuryTale.it",
+  "Authors": [
+    {
+      "Name": "konoi",
+      "Email": "your.email@example.com",
+      "Url": "https://your-website.com"
+    }
+  ],
+  "Website": "www.furytale.it",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false
+}
